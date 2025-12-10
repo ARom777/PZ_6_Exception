@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Users/ArtemR/source/repos/PZ_6_Exception/build",
+  "command": "C:/msys64/ucrt64/bin/g++.exe   -g -o CMakeFiles/program.dir/main.cpp.obj -c C:/Users/ArtemR/source/repos/PZ_6_Exception/main.cpp",
+  "file": "C:/Users/ArtemR/source/repos/PZ_6_Exception/main.cpp",
+  "output": "CMakeFiles/program.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/ArtemR/source/repos/PZ_6_Exception/build",
+  "command": "C:/msys64/ucrt64/bin/g++.exe   -g -o CMakeFiles/program.dir/DynamicArray.cpp.obj -c C:/Users/ArtemR/source/repos/PZ_6_Exception/DynamicArray.cpp",
+  "file": "C:/Users/ArtemR/source/repos/PZ_6_Exception/DynamicArray.cpp",
+  "output": "CMakeFiles/program.dir/DynamicArray.cpp.obj"
+},
+{
+  "directory": "C:/Users/ArtemR/source/repos/PZ_6_Exception/build",
+  "command": "C:/msys64/ucrt64/bin/g++.exe   -g -o CMakeFiles/program.dir/NewMethods.cpp.obj -c C:/Users/ArtemR/source/repos/PZ_6_Exception/NewMethods.cpp",
+  "file": "C:/Users/ArtemR/source/repos/PZ_6_Exception/NewMethods.cpp",
+  "output": "CMakeFiles/program.dir/NewMethods.cpp.obj"
+}
+]
