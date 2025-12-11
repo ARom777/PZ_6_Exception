@@ -46,7 +46,7 @@ public:
 
             if (result[i] < -100 || result[i] > 100) {
                 delete[] result;
-                throw std::overflow_error("Результат сложения выходит за диапазон [-100; 100]");
+                throw std::invalid_argument("Результат сложения выходит за диапазон [-100; 100]");
             }
         }
         if (sizeArr < maxSize) {
@@ -79,7 +79,7 @@ public:
 
             if (result[i] < -100 || result[i] > 100) {
                 delete[] result;
-                throw std::overflow_error("Результат вычитания выходит за диапазон [-100; 100]");
+                throw std::invalid_argument("Результат вычитания выходит за диапазон [-100; 100]");
             }
         }
 
